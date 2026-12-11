@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install pygbag
-      - run: python -m pygbag --build latarnik
+      - run: python -m pygbag --build 
       - uses: actions/upload-pages-artifact@v4
         with:
           path: latarnik/build/web
